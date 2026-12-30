@@ -40,8 +40,13 @@ Our finished Episode 1 is included for community teardown:
 (180.125s, ~23.4 MiB). Our format reference is Douyin AI-explainer creator
 **咔哒阿柠 (Kada Aning)** — structure only; her videos/copy/images/voice are
 **not** included here, please watch her originals on Douyin to compare.
-We ask for a teardown of structure, pacing, host performance, lip sync,
-voice, and aesthetics, plus concrete optimizations for Episode 2:
+We ask for a teardown focused on three priorities, in order:
+**(1) logic structure** — does the argument chain hold, chapter order,
+core-payoff placement; **(2) animation effects** — differential stills,
+pop-in timing, host/diagram motion vs. slideshow feel;
+**(3) production workflow** — our topic→evidence→script→storyboard→
+sample→voice→synthesis→review pipeline and five-space workbench.
+Plus concrete optimizations for Episode 2:
 see [Teardown request](docs/teardown-request.md).
 
 ## Docs

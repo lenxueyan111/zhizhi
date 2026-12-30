@@ -28,24 +28,66 @@ Douyin. We studied her pinned video and episodes 14 and 28 frame by frame.
   swaps + element pop-ins, 8–10s pain-point opening, core chapter mid-video,
   a visual change every 2–3s.
 
-## What we want torn down
+## What we want torn down — three priorities
 
+**Priority order: (1) logic, (2) animation, (3) production workflow.**
+Everything else (voice, lip sync, aesthetics, retention) is secondary.
 Please compare our Episode 1 against that reference structure and tell us,
 with timestamps where possible:
 
-1. **Structure** — opening hook, chapter order, where the core payoff lands,
-   callback/ending. What would you reorder or cut?
-2. **Pacing & rhythm** — shot length, visual-change cadence, subtitle length
-   and timing, dead air, PPT-slideshow feel in the diagram-heavy middle.
-3. **Host performance** — expression, gaze, gestures vs. content; where the
-   host feels wooden or like a paper doll.
-4. **Lip sync & voice** — mouth shapes vs. audio, visible teeth, pauses,
-   machine feel, emotion. Is audio-driven regeneration worth it, or is
-   side-profile narration the better route?
-5. **Aesthetics** — diagram design, colour, typography, character consistency,
-   ghosting/clipping, overall "hard AI taste" tells.
-6. **Retention** — where would a viewer swipe away? What is the single
-   highest-leverage fix for Episode 2?
+### 1. Logic structure （逻辑） — the main ask
+
+- Does the argument chain hold? Pain-point opening → mechanism → evidence →
+  verification steps a viewer can repeat → callback. Where does a step not
+  follow from the previous one, where is a claim asserted without evidence,
+  where do we explain the same thing twice?
+- Chapter order and core-payoff placement: is the core chapter where it
+  should be, or does the payoff land too late / too early?
+- Information density per shot: which shots carry two ideas that should be
+  split, which carry none and should be cut or merged?
+- Compared with the reference format's logic (hook in 8–10s, diagram-led
+  chapters, core mid-video): what structural moves are we missing?
+- Concrete proposal: how would you re-outline this exact topic in 26 shots
+  or fewer?
+
+### 2. Animation effects （动画效果） — the second ask
+
+- Differential stills + expression swaps + element pop-ins: where does motion
+  feel like a slideshow, where do pop-ins land on the wrong beat vs. the
+  narration, where is a visual change missing for >3s?
+- Host animation: expression/gaze/gesture vs. content, wooden/paper-doll
+  moments, lip-sync mouth shapes and visible teeth. Audio-driven
+  regeneration vs. side-profile narration — which route, and why?
+- Diagram animation: build-up order, highlighting, transitions (all hard
+  cuts now — should any be animated?), chapter bar and subtitle motion.
+- What animation techniques (rigging, layered parts, easing, camera moves)
+  would give the biggest quality jump for the least production cost?
+  Reference examples / tools welcome.
+
+### 3. Production workflow （制作流） — the third ask
+
+Our current pipeline: topic scoring (five dimensions) → primary-source
+evidence → script → storyboard → sample shots → voice lock → synthesis →
+full-watch review → owner confirmation + AI declaration before publish.
+Five linked workbench spaces (production control, material radar, topic &
+script, character styling, experience & experiments) with ID-relayed
+handover; spaces cannot read local PC files.
+
+- Where is this pipeline over-built or under-built for one episode a week?
+- Sample-first vs. full-render-first, voice-lock timing, review gates:
+  which step should move, merge, or be automated?
+- Character consistency (ghosting in outfit trials; fix = base image + one
+  change at a time): better asset-management approach?
+- Material registration blocking advancement (unmapped IDs): is the gate
+  worth it, or is there a lighter provenance scheme?
+- Tooling suggestions for script→storyboard→animation→voice→subtitle
+  automation that keep a human approval gate before publish.
+
+### Secondary
+
+Pacing/retention (where would a viewer swipe away?), voice quality
+(interim clone below expectation), aesthetics ("hard AI taste" tells),
+and the single highest-leverage fix for Episode 2.
 
 ## Known problems we already see (confirm or refute)
 
