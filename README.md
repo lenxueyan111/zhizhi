@@ -1,4 +1,29 @@
-# Zhizhi (知知) — AI Explainer Video Project
+# 🙏 Help Wanted — Zhizhi (知知) AI Explainer Video Project
+
+## Request for teardown help
+
+**We are asking for help.** Please tear down our finished Episode 1
+([`media/ep1-why-ai-makes-things-up-180s.mp4`](media/ep1-why-ai-makes-things-up-180s.mp4),
+180.125s) and tell us how to make Episode 2 better. Our format reference is
+Douyin AI-explainer creator **咔哒阿柠 (Kada Aning)** — structure only; her
+videos/copy/images/voice are **not** included here, please watch her
+originals on Douyin to compare.
+
+Please focus on three priorities, in order:
+
+1. **Logic structure** — Does the argument chain hold? Chapter order,
+   core-payoff placement, information density, where would you swipe away?
+2. **Animation effects** — Differential stills, pop-in timing, host/diagram
+   motion vs. slideshow feel, lip sync and host performance. What low-cost
+   animation upgrades would help most?
+3. **Production workflow** — Our topic → evidence → script → storyboard →
+   sample → voice → synthesis → review pipeline and five-space workbench.
+   Where is the bottleneck, what should we automate or cut?
+
+Concrete optimization suggestions with timestamps are especially welcome —
+please open an Issue. Full brief: [Teardown request](docs/teardown-request.md).
+
+---
 
 Zhizhi is a virtual-host AI explainer series in development. One fixed animated host explains AI topics in short landscape videos: a pain-point opening, diagram-led chapters, differential stills of the host, and plain-language verification steps viewers can repeat.
 
