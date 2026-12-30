@@ -10,4 +10,4 @@
 | Voice | Interim version in use | Final local voice not approved |
 | Host performance | 12.38s sample | Lip-sync / teeth; needs audio-driven regeneration |
 
-Radar candidates are registered as unauthorized until licensing is verified; they never enter the usable library or get published.
+Radar candidates are public information and citable for science explainers; directly reusing third-party media files needs a separate check.
